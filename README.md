@@ -7,8 +7,8 @@ On the site: https://vovazakharov.com/music/songs/unnoticed-things
 ## Files
 
 - `unnoticed_mix.flac` — the mix, unmastered: what the master was made from, converted to 44.1 kHz from the 48 kHz WAV render.
-- `unnoticed_master.flac` — the master, as the site plays it, picked in a blind test.
-- `unnoticed_master.master.mp3` — its 320k MP3 copy, which the site streams.
+- `Грёбаный бал - Незаметные штуки.flac` — the master, as the site plays it, picked in a blind test.
+- `Грёбаный бал - Незаметные штуки.mp3` — its 320k MP3 copy, which the site streams.
 - `mastering/` — the script that made the master: `master.py`, the `spectrum.py` it imports, and their `requirements.txt`.
 
 ## How it was mastered
