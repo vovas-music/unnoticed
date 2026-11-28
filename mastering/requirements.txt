@@ -1,0 +1,9 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch
+torchaudio
+demucs
+-r ../../../kernel/scripts/requirements-hearing.txt
+matchering
+soundfile
+scipy
+matplotlib
